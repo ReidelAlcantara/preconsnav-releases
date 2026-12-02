@@ -1,0 +1,9 @@
+# Ignorados del repo de releases
+
+# Los binarios se publican como assets de GitHub Releases, nunca en el arbol git
+*.exe
+*.msi
+*.msix
+*.zip
+*.tar.gz
+checksums.txt
