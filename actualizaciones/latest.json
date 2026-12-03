@@ -1,0 +1,11 @@
+{
+  "version": "0.9.0",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVZlaEVMZUk1ZTJzZHdlVFo1VlVXZ09JRTkvcGo4MFo0dG1PTWFtRG1ZWm5leG5LMTc4MFZMazNPM1Q0OUZCbnRRS1UyU0xxKzZzSnZHMXlFTThrU2p2eDgvZk52cndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2NDg3CWZpbGU6UHJlY29uc05hdl8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKTm5BaktlZ0poOXFxbVkwQ1RUenlFbUJNeWxVdkQzeGpFQ2d3Z3RvOHM3RkpxWXFUNEU5Vk84d3RRWHYxN2VlU3BjRTUvK3N0NEFhamtPN05tTmQzQ3c9PQo=",
+      "url": "https://github.com/ReidelAlcantara/preconsnav-releases/releases/download/v0.9.0/PreconsNav_0.9.0_x64-setup.exe"
+    }
+  },
+  "notes": "PreconsNav 0.9.0 — novedades en el CHANGELOG del repo principal.",
+  "pub_date": "2026-12-03T16:48:14Z"
+}
