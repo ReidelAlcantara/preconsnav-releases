@@ -86,15 +86,17 @@ jobs:
 
       # 3) Manifiesto del auto-updater: main/actualizaciones/latest.json
       #    (el endpoint configurado en tauri.conf.json lo lee desde
-      #    raw.githubusercontent.com).
+      #    raw.githubusercontent.com). OJO: se resguarda latest.json ANTES
+      #    de cambiar de rama (el checkout reemplaza el árbol de trabajo).
       - name: Publicar el manifiesto del updater (main)
         run: |
           version="$(tr -d '\r\n' < version.txt)"
+          cp latest.json "$RUNNER_TEMP/latest.json"
           git config user.name "preconsnav-ci"
           git config user.email "actions@github.com"
           git checkout -B main origin/main
           mkdir -p actualizaciones
-          cp latest.json actualizaciones/latest.json
+          cp "$RUNNER_TEMP/latest.json" actualizaciones/latest.json
           git add actualizaciones/latest.json
           git commit -m "actualizaciones: latest.json v$version" || echo "sin cambios en el manifiesto"
           git push origin main
